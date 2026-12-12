@@ -1,0 +1,90 @@
+[
+ {
+  "id": "IMG-001",
+  "file": "images/IMG-001.webp",
+  "section": "carousel",
+  "type": "concept",
+  "ratio": "4:3",
+  "ref": "單手立掌線稿參考圖",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, smiling East Asian child sitting cross-legged on a round cushion, right hand held vertically in front of chest palm facing left fingers up (single palm erect, exactly like coach reference), left hand palm-up in lap, huge green mountain behind and tiny bean sprout nearby, sunny sky, no text, no watermark",
+  "caption": "孩子單手立掌盤坐，背景大山與小豆苗童趣插畫",
+  "alt": "孩子單手立掌盤坐，背景大山與小豆苗童趣插畫"
+ },
+ {
+  "id": "IMG-002",
+  "file": "images/IMG-002.webp",
+  "section": "carousel",
+  "type": "concept",
+  "ratio": "4:3",
+  "ref": "單手立掌線稿參考圖",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, smiling child sitting cross-legged, right hand vertical palm in front of chest fingers up, left hand palm-up in lap, warm golden glow around hands and feet, sun rays, garden, no text, no watermark",
+  "caption": "孩子單手立掌盤坐，雙手暖光童趣插畫",
+  "alt": "孩子單手立掌盤坐，雙手暖光童趣插畫"
+ },
+ {
+  "id": "IMG-003",
+  "file": "images/IMG-003.webp",
+  "section": "carousel",
+  "type": "concept",
+  "ratio": "4:3",
+  "ref": "無",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, happy children clapping and singing outdoors, one playing ukulele, musical notes in air, sunshine and flowers, no text, no watermark",
+  "caption": "孩子們拍手唱歌彈烏克麗麗童趣插畫",
+  "alt": "孩子們拍手唱歌彈烏克麗麗童趣插畫"
+ },
+ {
+  "id": "IMG-004",
+  "file": "images/IMG-004.webp",
+  "section": "carousel",
+  "type": "concept",
+  "ratio": "4:3",
+  "ref": "無",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, children teamwork: one filming with small camera, one writing notebook, one delivering newspapers, sunny street with trees, no readable text, no watermark",
+  "caption": "孩子們拍片寫稿送報互相幫忙童趣插畫",
+  "alt": "孩子們拍片寫稿送報互相幫忙童趣插畫"
+ },
+ {
+  "id": "IMG-005",
+  "file": "images/IMG-005.webp",
+  "section": "carousel",
+  "type": "concept",
+  "ratio": "4:3",
+  "ref": "無",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, smiling child stepping up small stepping stones on sunny green hillside toward sunshine, arms slightly out for balance, no text, no watermark",
+  "caption": "孩子踩著小石頭往山坡上走童趣插畫",
+  "alt": "孩子踩著小石頭往山坡上走童趣插畫"
+ },
+ {
+  "id": "IMG-006",
+  "file": "images/IMG-006.webp",
+  "section": "carousel",
+  "type": "concept",
+  "ratio": "4:3",
+  "ref": "五套功法參考圖",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, smiling child in golden-yellow outfit standing feet shoulder-width apart, both arms raised above head bent in a big round circle palms facing down toward head (Falun Standing Stance like coach reference), sunny garden, no text, no watermark",
+  "caption": "孩子站立雙臂在頭上圍成圓圈童趣插畫",
+  "alt": "孩子站立雙臂在頭上圍成圓圈童趣插畫"
+ },
+ {
+  "id": "IMG-007",
+  "file": "images/IMG-007.webp",
+  "section": "carousel",
+  "type": "concept",
+  "ratio": "4:3",
+  "ref": "無",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, line of happy children holding hands walking into warm morning light, trees and flowers, no text, no watermark",
+  "caption": "孩子們手拉手迎著晨光往前走童趣插畫",
+  "alt": "孩子們手拉手迎著晨光往前走童趣插畫"
+ },
+ {
+  "id": "IMG-008",
+  "file": "images/IMG-008.webp",
+  "section": "carousel",
+  "type": "concept",
+  "ratio": "4:3",
+  "ref": "五套功法參考圖",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, peaceful smiling child sitting cross-legged, both hands overlapped palm-up in lap (seated pose like coach reference), glowing music box beside, soft stars and warm evening light, no text, no watermark",
+  "caption": "孩子盤坐雙手疊在小腹前，旁邊音樂盒與星光童趣插畫",
+  "alt": "孩子盤坐雙手疊在小腹前，旁邊音樂盒與星光童趣插畫"
+ }
+]

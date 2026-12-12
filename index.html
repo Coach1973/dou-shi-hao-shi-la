@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>都是好事啦｜兒童合唱｜Suno 創作</title>
+<meta name="description" content="一首兒童合唱：遇到好事、遇到難事，都是好事。童趣插畫像 KTV 螢幕一樣輪播，歌詞在底下跟著唱。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff7e0;color:#3d2c1a;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:22px;line-height:1.7;word-break:keep-all;line-break:strict;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif TC","Songti TC",serif;word-break:keep-all;line-break:strict}
+a{color:#c75100}
+.wrap{max-width:1020px;margin:0 auto;padding:0 24px}
+header{background:linear-gradient(180deg,#8fd8f2,#cdeffd);color:#243b4a;padding:56px 0 48px;border-bottom:6px solid #ffb703}
+header .kicker{color:#c75100;font-size:22px;letter-spacing:.14em}
+header h1{font-size:clamp(38px,5vw,60px);line-height:1.25;margin:12px 0;color:#1d3557}header h1 a{display:block;color:inherit;text-decoration:none;cursor:pointer}
+header p{max-width:860px;color:#33566b;font-size:22px}
+header .back{display:inline-block;margin-top:18px;color:#c75100;font-size:21px}
+main{padding:40px 0 72px}
+ .badge{display:inline-block;background:#fb8500;color:#fff;border-radius:999px;padding:6px 20px;font-size:21px;font-weight:700;margin-bottom:20px}
+.screen{background:#ffffff;border:3px solid #ffb703;border-radius:18px;box-shadow:6px 6px 0 rgba(255,183,3,.85);overflow:hidden}
+.car-view{position:relative;aspect-ratio:4/3;background:#000}
+.slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .8s;pointer-events:none}
+.slide.on{opacity:1;pointer-events:auto}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.92));color:#fff8e6;padding:48px 24px 18px}
+.slide figcaption b{display:block;font-family:"Noto Serif TC",serif;font-size:30px}
+.slide figcaption span{font-size:21px;color:#f2c14e}
+.car-bar{display:flex;align-items:center;gap:12px;padding:14px 18px}
+.car-btn{border:3px solid #ffb703;border-radius:50%;width:48px;height:48px;font-size:22px;background:#fff7e0;color:#c75100;cursor:pointer;flex:none}
+.cdots{display:flex;gap:10px;margin:0 auto}
+.cdot{width:16px;height:16px;border-radius:50%;border:2px solid #ffb703;background:#ffffff;cursor:pointer;padding:0}
+.cdot.on{background:#fb8500}
+.car-count{font-size:20px;font-weight:700;white-space:nowrap;color:#3d2c1a}
+.lyric{background:#ffffff;border:3px solid #ffb703;border-radius:18px;box-shadow:6px 6px 0 rgba(255,183,3,.85);padding:26px 30px;margin-top:28px}
+.lyric h2{font-size:32px;margin:0 0 6px;color:#1d3557}
+.lyric .sub{color:#6b7c8c;font-size:20px;margin:0 0 14px}
+.audio{width:100%;height:54px;display:block}
+.ktv-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 8px}
+.btn{border:3px solid #fb8500;border-radius:999px;background:#ffb703;color:#3d2c1a;padding:10px 22px;font-size:21px;font-weight:700;cursor:pointer;font-family:inherit}
+.btn.ghost{background:#ffffff;color:#c75100}
+.btn.sm{padding:7px 16px;font-size:20px}
+.ktv-time{font-size:21px;font-weight:700;min-width:130px}
+.ktv-hint{font-size:20px;color:#6b7c8c;margin:4px 0 12px}
+.ktv-box{position:relative;height:440px;overflow-y:auto;padding:150px 6px 170px;scrollbar-width:thin;border-top:2px solid #ffe3a3}
+.kl{display:block;width:fit-content;max-width:100%;font-size:26px;font-weight:700;line-height:1.7;white-space:normal;--p:0%;background:linear-gradient(90deg,#e65100 var(--p),rgba(61,44,26,.38) var(--p));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;cursor:pointer;overflow-wrap:break-word}
+.kl.gap{margin-top:22px}
+.kl.on{font-size:30px}
+.nw{white-space:nowrap}
+.copy-row{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+footer{background:#1d3557;color:#fff7e0;padding:48px 0 64px;border-top:6px solid #ffb703}
+footer .big{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(30px,3.6vw,44px);line-height:1.3;margin:0 0 20px;color:#ffffff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:21px}
+footer a{color:#ffd166}
+@media (max-width:900px){.ktv-box{height:380px;padding:120px 4px 140px}.kl{font-size:22px}.kl.on{font-size:25px}body{font-size:21px}.slide figcaption b{font-size:24px}.slide figcaption{padding:28px 16px 12px}.slide figcaption span{font-size:20px}header h1{font-size:30px}header .kicker{font-size:20px;letter-spacing:.08em}}
+@media (max-width:560px){body{word-break:normal;overflow-wrap:anywhere}}
+@media (prefers-reduced-motion:reduce){.slide{transition:none}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap">
+    <div class="kicker">Suno 創作 · 兒童合唱</div>
+    <h1><a href="#top">都是好事啦</a></h1>
+    <p>一首兒童合唱：遇到好事笑嘻嘻，遇到難事別著急——<span class="nw">我師父說：都是好事</span>。童趣插畫像 KTV 螢幕一樣輪播，歌詞在底下跟著唱，唱到哪裡、顏色就亮到哪裡。</p>
+    <a class="back" href="https://www.bymyway.com/" target="_blank" rel="noopener">← 回到大樹教練官網</a>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <span class="badge">兒童合唱 · <span class="nw">3:37</span></span>
+    <div class="screen" id="carousel">
+      <div class="car-view" id="carView">
+        <figure class="slide on" data-i="0"><img data-slot="IMG-001" src="images/IMG-001.webp" alt="孩子單手立掌盤坐，背景大山與小豆苗童趣插畫" width="1000" height="750" loading="eager"><figcaption><b>山高豆小</b><span>一會兒變得比山高，一會兒變得比豆小 · 場景插圖示意、非實拍照片</span></figcaption></figure>
+        <figure class="slide" data-i="1"><img data-slot="IMG-002" src="images/IMG-002.webp" alt="孩子單手立掌盤坐，雙手暖光童趣插畫" width="1000" height="750" loading="lazy"><figcaption><b>手心熱熱</b><span>手心熱熱，腳底麻 · 場景插圖示意、非實拍照片</span></figcaption></figure>
+        <figure class="slide" data-i="2"><img data-slot="IMG-003" src="images/IMG-003.webp" alt="孩子們拍手唱歌彈烏克麗麗童趣插畫" width="1000" height="750" loading="lazy"><figcaption><b>都是好事</b><span>都是好事，都是好事 · 場景插圖示意、非實拍照片</span></figcaption></figure>
+        <figure class="slide" data-i="3"><img data-slot="IMG-004" src="images/IMG-004.webp" alt="孩子們拍片寫稿送報互相幫忙童趣插畫" width="1000" height="750" loading="lazy"><figcaption><b>協調好</b><span>你幫我呀，我幫你，大家一起協調好 · 場景插圖示意、非實拍照片</span></figcaption></figure>
+        <figure class="slide" data-i="4"><img data-slot="IMG-005" src="images/IMG-005.webp" alt="孩子踩著小石頭往山坡上走童趣插畫" width="1000" height="750" loading="lazy"><figcaption><b>小石頭往上走</b><span>魔難好比小石頭，踩著它呀往上走 · 場景插圖示意、非實拍照片</span></figcaption></figure>
+        <figure class="slide" data-i="5"><img data-slot="IMG-006" src="images/IMG-006.webp" alt="孩子站立雙臂在頭上圍成圓圈童趣插畫" width="1000" height="750" loading="lazy"><figcaption><b>笑嘻嘻別著急</b><span>遇到好事笑嘻嘻，遇到難事別著急 · 場景插圖示意、非實拍照片</span></figcaption></figure>
+        <figure class="slide" data-i="6"><img data-slot="IMG-007" src="images/IMG-007.webp" alt="孩子們手拉手迎著晨光往前走童趣插畫" width="1000" height="750" loading="lazy"><figcaption><b>手拉手出發</b><span>我們手拉手，出發 · 場景插圖示意、非實拍照片</span></figcaption></figure>
+        <figure class="slide" data-i="7"><img data-slot="IMG-008" src="images/IMG-008.webp" alt="孩子盤坐雙手疊在小腹前，旁邊音樂盒與星光童趣插畫" width="1000" height="750" loading="lazy"><figcaption><b>我記住啦</b><span>好的，師父，我記住啦！ · 場景插圖示意、非實拍照片</span></figcaption></figure>
+      </div>
+      <div class="car-bar">
+        <button class="car-btn" id="prevBtn" type="button" aria-label="上一張">‹</button>
+        <div class="cdots" id="carDots">
+        <button type="button" class="cdot on" data-i="0" aria-label="第 1 張：山高豆小"></button>
+        <button type="button" class="cdot" data-i="1" aria-label="第 2 張：手心熱熱"></button>
+        <button type="button" class="cdot" data-i="2" aria-label="第 3 張：都是好事"></button>
+        <button type="button" class="cdot" data-i="3" aria-label="第 4 張：協調好"></button>
+        <button type="button" class="cdot" data-i="4" aria-label="第 5 張：小石頭往上走"></button>
+        <button type="button" class="cdot" data-i="5" aria-label="第 6 張：笑嘻嘻別著急"></button>
+        <button type="button" class="cdot" data-i="6" aria-label="第 7 張：手拉手出發"></button>
+        <button type="button" class="cdot" data-i="7" aria-label="第 8 張：我記住啦"></button>
+        </div>
+        <button class="car-btn" id="nextBtn" type="button" aria-label="下一張">›</button>
+        <span class="car-count" id="carCount">1 / 8</span>
+      </div>
+    </div>
+    <div class="lyric" id="lyric">
+      <h2>〈都是好事啦〉</h2>
+      <p class="sub">兒童合唱 · Suno 創作</p>
+      <audio id="audio" class="audio" src="song.mp3" controls preload="metadata"></audio>
+      <div class="ktv-controls">
+        <button class="btn" id="playBtn" type="button">▶ 播放跟著唱</button>
+        <button class="btn ghost sm" id="rewindBtn" type="button">↺ 從頭</button>
+        <span class="ktv-time" id="ktvTime">0:00 / 3:37</span>
+      </div>
+      <p class="ktv-hint">按播放，歌詞就跟著音樂走；暫停、快轉、點任一句歌詞，都會自動對上，不用再按兩次。</p>
+      <div class="ktv-box" id="ktvBox" aria-live="off"></div>
+      <div class="copy-row"><button class="btn ghost" id="copyLyric" type="button">複製歌詞</button><a class="btn ghost" href="song.lrc" download="都是好事啦.lrc">下載 LRC</a></div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="big">遇到好事，遇到難事，<br>都是好事啦！</p>
+    <ul>
+      <li>本網頁由 Muse AI 製作</li>
+      <li>出品人 <a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></li>
+      <li>友善連結 <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></li>
+      <li><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+(function(){
+'use strict';
+var LINES=[["雙腿盤好 手立掌",15.7,19.34,0],["閉上眼睛 心敞亮",19.34,23.08,0],["一會兒變得 比山高",23.08,26.68,0],["一會兒變得 比豆小",26.68,29.32,0],["我師父說：都是好事",29.32,37.2,0],["手心熱熱 腳底麻",37.2,40.8,0],["頭疼腦脹 眼昏花",40.8,43.98,0],["每個人都 有變化",43.98,47.66,0],["我的身體 怎麼啦？",47.66,50.56,0],["我師父說：都是好事",50.56,58.38,0],["都是好事 都是好事",58.38,62.5,1],["我師父說 都是好事",62.5,66.14,0],["甚麼事情 都是好事",66.14,69.78,0],["啦啦啦 啦啦啦",69.78,73.2,0],["你來拍片 我寫稿",73.2,77.3,1],["她貼廣告 我送報",77.3,79.92,0],["你幫我呀 我幫你",79.92,84.32,0],["大家一起 協調好",84.32,87.38,0],["我師父說：都是好事",87.38,94.94,0],["街上宣講 電話打",94.94,98.96,0],["網上寫作 傳單發",98.96,102.58,0],["只要為了 救人呀",102.58,105.16,0],["不管用了 啥辦法",105.16,108.52,0],["我師父說：都是好事",108.52,116.54,0],["跌跌撞撞 揮揮手",116.54,120.16,1],["一回生來 二回熟",120.16,124.04,0],["魔難好比 小石頭",124.04,126.96,0],["踩著它呀 往上走",126.96,130.32,0],["我師父說：讓它多來、快來",130.32,134.28,0],["自己好提高的快",134.28,138.15,0],["都是好事 都是好事",138.15,141.46,1],["我師父說 都是好事",141.46,145.22,0],["甚麼事情 都是好事",145.22,148.88,0],["啦啦啦 啦啦啦",148.88,152.89,0],["遇到好事 笑嘻嘻",152.89,156.28,1],["遇到難事 別著急",156.28,158.96,0],["有人中傷 有人誇",158.96,162.44,0],["晚上做夢 夢見啥",162.44,166.18,0],["我師父說：都是好事",166.18,173.2,0],["所以呀 不怕不怕",173.2,177.1,1],["我們手拉手 出發",177.1,180.52,0],["去講真相 去救人",180.52,184.34,0],["禮義圓明 每一家",184.34,188.58,0],["無論遇到好事與不好的事",188.58,192.12,1],["因為你要修煉才有這些事",192.12,195.86,0],["啦啦啦 啦啦啦",195.86,200.28,0],["我師父說——",200.28,202.42,0],["都是好事",202.42,206.58,0],["好的，師父，我記住啦！",206.58,216.8,0]];
+var DUR=216.80;
+var LYRIC_TEXT="雙腿盤好 手立掌\n閉上眼睛 心敞亮\n一會兒變得 比山高\n一會兒變得 比豆小\n我師父說：都是好事\n手心熱熱 腳底麻\n頭疼腦脹 眼昏花\n每個人都 有變化\n我的身體 怎麼啦？\n我師父說：都是好事\n都是好事 都是好事\n我師父說 都是好事\n甚麼事情 都是好事\n啦啦啦 啦啦啦\n你來拍片 我寫稿\n她貼廣告 我送報\n你幫我呀 我幫你\n大家一起 協調好\n我師父說：都是好事\n街上宣講 電話打\n網上寫作 傳單發\n只要為了 救人呀\n不管用了 啥辦法\n我師父說：都是好事\n跌跌撞撞 揮揮手\n一回生來 二回熟\n魔難好比 小石頭\n踩著它呀 往上走\n我師父說：讓它多來、快來\n自己好提高的快\n都是好事 都是好事\n我師父說 都是好事\n甚麼事情 都是好事\n啦啦啦 啦啦啦\n遇到好事 笑嘻嘻\n遇到難事 別著急\n有人中傷 有人誇\n晚上做夢 夢見啥\n我師父說：都是好事\n所以呀 不怕不怕\n我們手拉手 出發\n去講真相 去救人\n禮義圓明 每一家\n無論遇到好事與不好的事\n因為你要修煉才有這些事\n啦啦啦 啦啦啦\n我師父說——\n都是好事\n好的，師父，我記住啦！";
+var audio=document.getElementById('audio'), cur=-1, raf=0;
+var box=document.getElementById('ktvBox'), playBtn=document.getElementById('playBtn'), timeEl=document.getElementById('ktvTime');
+var els=LINES.map(function(l){var d=document.createElement('span');d.className='kl'+(l[3]?' gap':'');d.textContent=l[0];box.appendChild(d);return d;});
+function fmt(t){t=Math.max(0,t);var m=Math.floor(t/60),s=Math.floor(t%60);return m+':'+(s<10?'0':'')+s;}
+function glide(to){var from=box.scrollTop,t0=performance.now(),D=450;function step(n){var k=Math.min(1,(n-t0)/D);box.scrollTop=from+(to-from)*(1-Math.pow(1-k,3));if(k<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+function render(){var t=audio.currentTime||0,act=-1,i;for(i=0;i<LINES.length;i++){if(t>=LINES[i][1])act=i;else break;}for(i=0;i<LINES.length;i++){var p=0;if(i<act)p=100;else if(i===act){var l=LINES[i];p=Math.max(0,Math.min(100,(t-l[1])/(l[2]-l[1])*100));}els[i].style.setProperty('--p',p.toFixed(1)+'%');}if(act!==cur){if(cur>=0)els[cur].classList.remove('on');cur=act;if(act>=0){els[act].classList.add('on');glide(els[act].offsetTop-box.clientHeight/2+els[act].offsetHeight/2);}else glide(0);}timeEl.textContent=fmt(t)+' / 3:37';}
+function loop(){render();if(!audio.paused&&!audio.ended)raf=requestAnimationFrame(loop);}
+function syncBtn(){playBtn.textContent=audio.paused?'▶ 播放跟著唱':'❚❚ 暫停';}
+audio.addEventListener('play',function(){syncBtn();loop();});
+audio.addEventListener('pause',function(){syncBtn();cancelAnimationFrame(raf);render();});
+audio.addEventListener('ended',function(){syncBtn();cancelAnimationFrame(raf);render();});
+audio.addEventListener('seeked',render);
+audio.addEventListener('loadedmetadata',render);
+playBtn.addEventListener('click',function(){if(audio.paused){audio.play();}else{audio.pause();}});
+document.getElementById('rewindBtn').addEventListener('click',function(){audio.currentTime=0;render();});
+els.forEach(function(el,i){el.addEventListener('click',function(){audio.currentTime=LINES[i][1]+0.01;audio.play();render();});});
+document.getElementById('copyLyric').addEventListener('click',function(){var t=this;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(LYRIC_TEXT).then(function(){t.textContent='已複製';setTimeout(function(){t.textContent='複製歌詞';},1600);});}else{t.textContent='請手動選取歌詞複製';setTimeout(function(){t.textContent='複製歌詞';},2000);}});
+render();
+/* ---- 大螢幕輪播：8 張，12 秒一張，滑鼠移上去暫停 ---- */
+var slides=Array.prototype.slice.call(document.querySelectorAll('#carView .slide'));
+var dots=Array.prototype.slice.call(document.querySelectorAll('#carDots .cdot'));
+var count=document.getElementById('carCount'), car=document.getElementById('carousel'), idx=0, timer=null;
+function show(i){idx=(i+slides.length)%slides.length;slides.forEach(function(s,j){s.classList.toggle('on',j===idx);});dots.forEach(function(d,j){d.classList.toggle('on',j===idx);});count.textContent=(idx+1)+' / '+slides.length;}
+function auto(){clearInterval(timer);timer=setInterval(function(){show(idx+1);},12000);}
+document.getElementById('prevBtn').addEventListener('click',function(){show(idx-1);auto();});
+document.getElementById('nextBtn').addEventListener('click',function(){show(idx+1);auto();});
+dots.forEach(function(d,i){d.addEventListener('click',function(){show(i);auto();});});
+car.addEventListener('mouseenter',function(){clearInterval(timer);});
+car.addEventListener('mouseleave',auto);
+car.addEventListener('focusin',function(){clearInterval(timer);});
+car.addEventListener('focusout',auto);
+auto();
+})();
+</script>
+</body>
+</html>
