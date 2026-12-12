@@ -5,8 +5,8 @@
   "section": "carousel",
   "type": "concept",
   "ratio": "4:3",
-  "ref": "單手立掌線稿參考圖",
-  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, smiling East Asian child sitting cross-legged on a round cushion, right hand held vertically in front of chest palm facing left fingers up (single palm erect, exactly like coach reference), left hand palm-up in lap, huge green mountain behind and tiny bean sprout nearby, sunny sky, no text, no watermark",
+  "ref": "單手立掌線稿參考圖（女生腿向與男生相反）",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, smiling East Asian girl sitting in full double lotus on a round cushion, both feet flipped up onto opposite thighs soles up, female leg direction: left leg front/top crossing, left foot on right thigh toes pointing viewer's left, right foot behind on left thigh; right hand single palm erect close against chest palm facing left fingers up, left hand palm-up at lower abdomen, huge green mountain behind and tiny bean sprout nearby, sunny sky, no text, no watermark",
   "caption": "孩子單手立掌盤坐，背景大山與小豆苗童趣插畫",
   "alt": "孩子單手立掌盤坐，背景大山與小豆苗童趣插畫"
  },
@@ -82,8 +82,8 @@
   "section": "carousel",
   "type": "concept",
   "ratio": "4:3",
-  "ref": "五套功法參考圖",
-  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, peaceful smiling child sitting cross-legged, both hands overlapped palm-up in lap (seated pose like coach reference), glowing music box beside, soft stars and warm evening light, no text, no watermark",
+  "ref": "男生結印參考照、五套功法參考圖",
+  "prompt": "Bright cheerful children's picture-book illustration, soft watercolor, landscape 4:3, peaceful smiling East Asian boy in golden-yellow outfit sitting in full double lotus, both feet flipped up onto opposite thighs soles up, male leg direction: right leg front/top crossing, right foot on left thigh toes pointing viewer's right, left foot behind on right thigh; male jieyin seal at lower abdomen, palms up, left hand on top of right hand, fingers overlapping, thumb tips lightly touching; glowing music box beside, soft stars and warm evening light, no text, no watermark",
   "caption": "孩子盤坐雙手疊在小腹前，旁邊音樂盒與星光童趣插畫",
   "alt": "孩子盤坐雙手疊在小腹前，旁邊音樂盒與星光童趣插畫"
  }
